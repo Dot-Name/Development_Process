@@ -1,38 +1,39 @@
 import './App.css'
-import {useState} from 'react';
-
+import Counter from './components/Counter.jsx'
+import Password from './components/Password.jsx'
+import TextArea from './components/TextArea.jsx'
 const App = ()=> {
-  const [count, setCount] = useState(0);
-  const [show, setShow] = useState(false);
-  const [message, setMessage] = useState('');
-  const [darkMode, setDarkMode] = useState(false);
-  function inc(){
-    setCount(count + 1);
-  }
+  // const [count, setCount] = useState(0);
+  // const [show, setShow] = useState(false);
+  // const [message, setMessage] = useState('');
+  // const [darkMode, setDarkMode] = useState(false);
+  // function inc(){
+  //   setCount(count + 1);
+  // }
 
-  function dec(){
-    if(count > 0){
-      setCount(count - 1);
-    }
-  } 
-  function reset(){
-    setCount(0);
-  }
+  // function dec(){
+  //   if(count > 0){
+  //     setCount(count - 1);
+  //   }
+  // } 
+  // function reset(){
+  //   setCount(0);
+  // }
 
-  function passwordShow(){
-    show?setShow(false):setShow(true);
-  }
-  function Character(event){
-    setMessage(event.target.value);
+  // function passwordShow(){
+  //   show?setShow(false):setShow(true);
+  // }
+  // function Character(event){
+  //   setMessage(event.target.value);
  
-  }
-  function toggleDarkMode(){
-    setDarkMode(prev=>!prev);
-  }
+  // }
+  // function toggleDarkMode(){
+  //   setDarkMode(prev=>!prev);
+  // }
 
   return (
     <div className="  w-dvw h-dvh">
-
+{/* 
       <div >
         <h1>Counter</h1>
         <button onClick={inc} className='bg-blue-500 text-white px-4 py-2 rounded'>Increase</button>
@@ -61,7 +62,12 @@ const App = ()=> {
         <h1 className={`${darkMode?'text-white':'text-black'} text-xl font-bold`}>Dashboard</h1>
         <button className={`${darkMode?'text-white':'text-black'} bg-${darkMode?'gray-600':'gray-300'} hover:bg-${darkMode?'gray-700':'gray-400'} px-4 py-2 rounded`} onClick={toggleDarkMode}>{darkMode? "Dark Mode" : "Light Mode"}</button>
       </div>
-      
+       */}
+
+       
+       <Counter/>
+      <Password/>
+      <TextArea/>
     </div>
   )
 }
